@@ -2,7 +2,7 @@
 
 A lightweight, local-first academic grade calculator for tracking subject scores and computing weighted grades in real time. It combines a subject-focused workspace with category breakdowns and target grade estimation in a restrained interface inspired by Microsoft Fluent 2.
 
-**Live Demo:** [https://wraithisc.github.io/grade-calculator/](https://wraithisc.github.io/grade-calculator/)
+**Live Demo:** [[https://wraithisc.github.io/grade-calculator/](https://wraithisc.github.io/grade-calculator/)](https://wraithisc.github.io/for-school-grade_calculator/)
 
 ## Features
 
